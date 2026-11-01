@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-10-25T08:36:03.767Z",
-  "finishedAt": "2026-10-25T08:36:13.672Z",
+  "startedAt": "2026-11-01T10:41:35.648Z",
+  "finishedAt": "2026-11-01T10:41:43.903Z",
   "dryRun": false,
   "registryErrors": [],
   "sources": [
@@ -8,18 +8,9 @@
       "sourceId": "club-offers",
       "gymId": null,
       "docType": "offer",
-      "status": "updated",
+      "status": "unchanged",
       "url": "https://boutique.boxingcenter.fr/abonnements",
-      "changes": {
-        "added": [
-          "abonnement-boxe-boxing-center-toulouse"
-        ],
-        "removed": [
-          "abonnement-boxe-des-29-boxing-center-toulouse"
-        ],
-        "repriced": [],
-        "changed": true
-      },
+      "changes": null,
       "error": null
     },
     {
@@ -38,12 +29,9 @@
       "sourceId": "saint-cyprien-profile",
       "gymId": "saint-cyprien",
       "docType": "profile",
-      "status": "updated",
+      "status": "unchanged",
       "url": "https://club-boxe-toulouse.com/",
-      "changes": {
-        "fields": [],
-        "changed": false
-      },
+      "changes": null,
       "error": null
     },
     {
@@ -59,12 +47,9 @@
       "sourceId": "etats-unis-profile",
       "gymId": "etats-unis",
       "docType": "profile",
-      "status": "updated",
+      "status": "unchanged",
       "url": "https://clubmma.fr/",
-      "changes": {
-        "fields": [],
-        "changed": false
-      },
+      "changes": null,
       "error": null
     },
     {
@@ -140,29 +125,11 @@
       "error": null
     }
   ],
-  "changes": [
-    {
-      "at": "2026-10-25T08:36:03.767Z",
-      "sourceId": "club-offers",
-      "gymId": null,
-      "docType": "offer",
-      "url": "https://boutique.boxingcenter.fr/abonnements",
-      "detail": {
-        "added": [
-          "abonnement-boxe-boxing-center-toulouse"
-        ],
-        "removed": [
-          "abonnement-boxe-des-29-boxing-center-toulouse"
-        ],
-        "repriced": [],
-        "changed": true
-      }
-    }
-  ],
+  "changes": [],
   "stats": {
     "total": 12,
-    "updated": 7,
-    "unchanged": 5,
+    "updated": 4,
+    "unchanged": 8,
     "failed": 0,
     "blocked": 0,
     "unresolved": 0,
