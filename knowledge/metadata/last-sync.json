@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-15T11:18:59.130Z",
-  "finishedAt": "2026-11-15T11:19:12.901Z",
+  "startedAt": "2026-11-22T11:45:08.826Z",
+  "finishedAt": "2026-11-22T11:45:23.493Z",
   "dryRun": false,
   "registryErrors": [],
   "sources": [
@@ -107,12 +107,9 @@
       "sourceId": "portet-profile",
       "gymId": "portet",
       "docType": "profile",
-      "status": "updated",
+      "status": "unchanged",
       "url": "https://boxing-center-portet.fr/",
-      "changes": {
-        "fields": [],
-        "changed": false
-      },
+      "changes": null,
       "error": null
     },
     {
@@ -128,8 +125,8 @@
   "changes": [],
   "stats": {
     "total": 12,
-    "updated": 4,
-    "unchanged": 8,
+    "updated": 3,
+    "unchanged": 9,
     "failed": 0,
     "blocked": 0,
     "unresolved": 0,
