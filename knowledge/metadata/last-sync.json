@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-22T11:45:08.826Z",
-  "finishedAt": "2026-11-22T11:45:23.493Z",
+  "startedAt": "2026-11-29T12:17:57.135Z",
+  "finishedAt": "2026-11-29T12:18:12.611Z",
   "dryRun": false,
   "registryErrors": [],
   "sources": [
@@ -47,10 +47,10 @@
       "sourceId": "etats-unis-profile",
       "gymId": "etats-unis",
       "docType": "profile",
-      "status": "unchanged",
+      "status": "failed",
       "url": "https://clubmma.fr/",
       "changes": null,
-      "error": null
+      "error": "HTTP 402"
     },
     {
       "sourceId": "etats-unis-planning",
@@ -126,12 +126,12 @@
   "stats": {
     "total": 12,
     "updated": 3,
-    "unchanged": 9,
-    "failed": 0,
+    "unchanged": 8,
+    "failed": 1,
     "blocked": 0,
     "unresolved": 0,
     "empty": 0,
     "skipped": 0
   },
-  "ok": true
+  "ok": false
 }
