@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-29T12:17:57.135Z",
-  "finishedAt": "2026-11-29T12:18:12.611Z",
+  "startedAt": "2026-12-06T12:18:35.196Z",
+  "finishedAt": "2026-12-06T12:18:56.490Z",
   "dryRun": false,
   "registryErrors": [],
   "sources": [
@@ -29,9 +29,12 @@
       "sourceId": "saint-cyprien-profile",
       "gymId": "saint-cyprien",
       "docType": "profile",
-      "status": "unchanged",
+      "status": "updated",
       "url": "https://club-boxe-toulouse.com/",
-      "changes": null,
+      "changes": {
+        "fields": [],
+        "changed": false
+      },
       "error": null
     },
     {
@@ -47,10 +50,17 @@
       "sourceId": "etats-unis-profile",
       "gymId": "etats-unis",
       "docType": "profile",
-      "status": "failed",
-      "url": "https://clubmma.fr/",
-      "changes": null,
-      "error": "HTTP 402"
+      "status": "updated",
+      "url": "https://boxingcenter.fr/salle-de-sport-toulouse/boxing-center-salle-de-toulouse-etats-unis/",
+      "changes": {
+        "fields": [
+          "phone",
+          "address",
+          "hours"
+        ],
+        "changed": true
+      },
+      "error": null
     },
     {
       "sourceId": "etats-unis-planning",
@@ -107,9 +117,12 @@
       "sourceId": "portet-profile",
       "gymId": "portet",
       "docType": "profile",
-      "status": "unchanged",
+      "status": "updated",
       "url": "https://boxing-center-portet.fr/",
-      "changes": null,
+      "changes": {
+        "fields": [],
+        "changed": false
+      },
       "error": null
     },
     {
@@ -122,16 +135,32 @@
       "error": null
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "at": "2026-12-06T12:18:35.196Z",
+      "sourceId": "etats-unis-profile",
+      "gymId": "etats-unis",
+      "docType": "profile",
+      "url": "https://boxingcenter.fr/salle-de-sport-toulouse/boxing-center-salle-de-toulouse-etats-unis/",
+      "detail": {
+        "fields": [
+          "phone",
+          "address",
+          "hours"
+        ],
+        "changed": true
+      }
+    }
+  ],
   "stats": {
     "total": 12,
-    "updated": 3,
-    "unchanged": 8,
-    "failed": 1,
+    "updated": 6,
+    "unchanged": 6,
+    "failed": 0,
     "blocked": 0,
     "unresolved": 0,
     "empty": 0,
     "skipped": 0
   },
-  "ok": false
+  "ok": true
 }

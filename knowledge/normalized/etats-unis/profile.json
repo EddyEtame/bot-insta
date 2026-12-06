@@ -1,54 +1,54 @@
 {
   "gymId": "etats-unis",
   "sourceId": "etats-unis-profile",
-  "sourceUrl": "https://clubmma.fr/",
-  "name": "Boxing Center Toulouse États-Unis",
-  "description": "Club MMA à Toulouse, avenue des États-Unis : cage officielle, grappling, jiu-jitsu et boxe. 1 200 m², cours tous niveaux. Séance d'essai 10 €.",
-  "address": {
-    "street": "388 Avenue des États-Unis",
-    "postalCode": "31200",
-    "city": "Toulouse",
-    "full": "388 Avenue des États-Unis, 31200 Toulouse",
-    "source": "json-ld"
-  },
-  "phone": "05 62 24 46 82",
+  "sourceUrl": "https://boxingcenter.fr/salle-de-sport-toulouse/boxing-center-salle-de-toulouse-etats-unis/",
+  "name": "Boxing Center Toulouse - Salle de Sport et Club de Boxe, Boxe Anglaise, Boxe Thaï, Kick Boxing et MMA",
+  "description": "La plus grande salle de sports de combat de France, à Toulouse États-Unis. Boxe, MMA, toutes disciplines, tous niveaux.",
+  "address": null,
+  "phone": "09 39 03 67 48",
   "email": "boxingcenter31@gmail.com",
   "hours": [
     {
       "day": "lundi",
       "open": "10:00",
-      "close": "21:15",
-      "source": "json-ld"
+      "close": "21:30",
+      "source": "text",
+      "evidence": "Lundi au Samedi : 10h00 – 21h30"
     },
     {
       "day": "mardi",
       "open": "10:00",
-      "close": "21:15",
-      "source": "json-ld"
+      "close": "21:30",
+      "source": "text",
+      "evidence": "Lundi au Samedi : 10h00 – 21h30"
     },
     {
       "day": "mercredi",
       "open": "10:00",
-      "close": "21:15",
-      "source": "json-ld"
+      "close": "21:30",
+      "source": "text",
+      "evidence": "Lundi au Samedi : 10h00 – 21h30"
     },
     {
       "day": "jeudi",
       "open": "10:00",
-      "close": "21:15",
-      "source": "json-ld"
+      "close": "21:30",
+      "source": "text",
+      "evidence": "Lundi au Samedi : 10h00 – 21h30"
     },
     {
       "day": "vendredi",
       "open": "10:00",
-      "close": "21:15",
-      "source": "json-ld"
+      "close": "21:30",
+      "source": "text",
+      "evidence": "Lundi au Samedi : 10h00 – 21h30"
     },
     {
       "day": "samedi",
       "open": "10:00",
-      "close": "21:15",
-      "source": "json-ld"
+      "close": "21:30",
+      "source": "text",
+      "evidence": "Lundi au Samedi : 10h00 – 21h30"
     }
   ],
   "disciplines": [
@@ -56,10 +56,11 @@
     "MMA",
     "Grappling",
     "Cross training",
-    "Hyrox"
+    "Hyrox",
+    "Boxe éducative"
   ],
   "hasStructuredData": true,
-  "checkedAt": "2026-10-25T08:36:03.767Z",
-  "polledAt": "2026-10-25T08:36:03.767Z",
-  "contentHash": "841b42a44c105ce798eb77fb30ea0321fcbc788a7914cf4a542ef153518ba88c"
+  "checkedAt": "2026-12-06T12:18:35.196Z",
+  "polledAt": "2026-12-06T12:18:35.196Z",
+  "contentHash": "0cd2f20edd79d0f8ba548a27d379a0be90cea3d95c634acd5b9e27cc0bda774f"
 }
