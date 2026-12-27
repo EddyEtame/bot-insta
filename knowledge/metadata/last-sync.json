@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-20T09:37:16.797Z",
-  "finishedAt": "2026-12-20T09:37:28.029Z",
+  "startedAt": "2026-12-27T10:35:13.087Z",
+  "finishedAt": "2026-12-27T10:35:26.786Z",
   "dryRun": false,
   "registryErrors": [],
   "sources": [
@@ -29,12 +29,9 @@
       "sourceId": "saint-cyprien-profile",
       "gymId": "saint-cyprien",
       "docType": "profile",
-      "status": "updated",
+      "status": "unchanged",
       "url": "https://club-boxe-toulouse.com/",
-      "changes": {
-        "fields": [],
-        "changed": false
-      },
+      "changes": null,
       "error": null
     },
     {
@@ -113,12 +110,9 @@
       "sourceId": "portet-profile",
       "gymId": "portet",
       "docType": "profile",
-      "status": "updated",
+      "status": "unchanged",
       "url": "https://boxing-center-portet.fr/",
-      "changes": {
-        "fields": [],
-        "changed": false
-      },
+      "changes": null,
       "error": null
     },
     {
@@ -134,8 +128,8 @@
   "changes": [],
   "stats": {
     "total": 12,
-    "updated": 6,
-    "unchanged": 6,
+    "updated": 4,
+    "unchanged": 8,
     "failed": 0,
     "blocked": 0,
     "unresolved": 0,
